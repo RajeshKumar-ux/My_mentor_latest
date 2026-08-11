@@ -19,6 +19,22 @@
   --color-muted: #64748b;
   --color-footer: #020617;
 
+  /* Digipin Academy (SkillHub) dark theme */
+  --color-sh-bg: #0a0e1a;
+  --color-sh-surface: #10152420;
+  --color-sh-card: #131a2b;
+  --color-sh-card-2: #171f34;
+  --color-sh-border: #ffffff1a;
+  --color-sh-primary: #6366f1;
+  --color-sh-primary-2: #22d3ee;
+  --color-sh-success: #22c55e;
+  --color-sh-warning: #f59e0b;
+  --color-sh-error: #f43f5e;
+  --color-sh-gold: #fbbf24;
+  --color-sh-heading: #f8fafc;
+  --color-sh-body: #cbd5e1;
+  --color-sh-muted: #8b93a7;
+
   /* Fonts */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
@@ -135,6 +151,47 @@ body {
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Digipin Academy (SkillHub) */
+.sh-root {
+  background: var(--color-sh-bg);
+  color: var(--color-sh-body);
+  min-height: 100%;
+  background-image:
+    radial-gradient(60rem 40rem at 100% -10%, rgba(99, 102, 241, 0.16), transparent),
+    radial-gradient(50rem 30rem at -10% 10%, rgba(34, 211, 238, 0.10), transparent);
+  background-attachment: fixed;
+}
+
+.sh-glass {
+  background: var(--color-sh-card);
+  border: 1px solid var(--color-sh-border);
+}
+
+.sh-glass-strong {
+  background: var(--color-sh-card-2);
+  border: 1px solid var(--color-sh-border);
+  backdrop-filter: blur(16px);
+}
+
+.sh-gradient-primary {
+  background-image: linear-gradient(90deg, var(--color-sh-primary), var(--color-sh-primary-2));
+}
+
+.sh-text-gradient {
+  background-image: linear-gradient(90deg, var(--color-sh-primary), var(--color-sh-primary-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.sh-glow-current {
+  box-shadow: 0 0 0 2px var(--color-sh-primary), 0 0 32px rgba(99, 102, 241, 0.55);
+}
+
+.sh-glow-gold {
+  box-shadow: 0 0 0 2px var(--color-sh-gold), 0 0 28px rgba(251, 191, 36, 0.45);
 }
 
 /* Focus visibility for accessibility */

@@ -10,7 +10,7 @@ import { AuthModal } from "@/components/layout/auth-modal";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
-  { label: "SkillHub (LMS)", href: "#learning" },
+  { label: "SkillHub (LMS)", href: "/skillhub" },
   { label: "Career Path", href: "#career-journey" },
   { label: "Career Score", href: "#career-readiness" },
   { label: "Become Mentor", href: "#mentor-booking" },
