@@ -1,0 +1,17 @@
+export const TRANSFORMATION_TIMELINE = [
+  { title: "Class 9 Student", icon: "🎒" },
+  { title: "Discovers Interests", icon: "🔍" },
+  { title: "Career Assessment", icon: "📋" },
+  { title: "Chooses Stream", icon: "🧭" },
+  { title: "Entrance Preparation", icon: "📖" },
+  { title: "College", icon: "🎓" },
+  { title: "SkillHub Learning", icon: "💡" },
+  { title: "Projects", icon: "🛠️" },
+  { title: "Career Graph", icon: "📊" },
+  { title: "Career Readiness", icon: "🎯" },
+  { title: "Internship", icon: "💼" },
+  { title: "Placement", icon: "🚀" },
+  { title: "Career Growth", icon: "📈" },
+  { title: "Leadership", icon: "👑" },
+  { title: "Mentor", icon: "🤝" },
+];
